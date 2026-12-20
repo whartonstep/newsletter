@@ -1,0 +1,12 @@
+<section class="cell archive">
+  <div class="cell-head">All issues</div>
+  <div class="cell-body">
+    {% for post in site.categories[page.section] %}
+    <a class="archive-row" href="{{ post.url | relative_url }}">
+      <span class="archive-date">{{ post.date | date: "%b %-d, %Y" }}</span>
+      <span class="archive-title">{{ post.title }}</span>
+      <span class="archive-teaser">{{ post.highlights }}</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>

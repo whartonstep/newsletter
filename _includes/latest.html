@@ -1,0 +1,12 @@
+{% assign sec = site.sections[page.section] %}
+{% assign list = site.categories[page.section] %}
+{% assign latest = list.first %}
+{% if latest %}
+  {% include issue.html post=latest %}
+  <div class="issue-nav">
+    {% if list[1] %}<a href="{{ list[1].url | relative_url }}">← {{ list[1].date | date: "%B %-d" }} issue</a>{% else %}<span></span>{% endif %}
+    <a href="{{ sec.archive | relative_url }}">All issues →</a>
+  </div>
+{% else %}
+  <p>No issues yet.</p>
+{% endif %}

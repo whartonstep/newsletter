@@ -1,0 +1,39 @@
+title: "STEP Newsletters"
+baseurl: "/newsletter"          # must match the repo name: whartonstep/newsletter
+url: "https://whartonstep.github.io"
+
+resourcehub_url: "https://whartonstep.github.io/resourcehub/"
+logo_url: "https://whartonstep.github.io/resourcehub/images/step-logo.jpg"
+favicon_url: "https://whartonstep.github.io/resourcehub/images/favicon.png"
+linktree_url: "https://linktr.ee/step.wharton"
+
+# The two newsletters. Each has its own link; neither page links to the other.
+sections:
+  first-years:
+    name: "STEP First-Years' Newsletter"
+    description: "Weekly news, events and reminders for STEP first-years."
+    home: "/"
+    archive: "/archive/"
+  leadership:
+    name: "STEP Leadership Newsletter"
+    description: "Weekly updates for STEP leadership."
+    home: "/leadership/"
+    archive: "/leadership/archive/"
+    hide_from_search: true
+
+markdown: kramdown
+timezone: America/New_York
+
+defaults:
+  - scope: { path: "first-years", type: posts }
+    values: { layout: issue, section: first-years, permalink: "/issues/:year-:month-:day/" }
+  - scope: { path: "leadership", type: posts }
+    values: { layout: issue, section: leadership, permalink: "/leadership/issues/:year-:month-:day/" }
+  - scope: { path: "leadership" }
+    values: { section: leadership }
+  - scope: { path: "" }
+    values: { section: first-years }
+
+exclude:
+  - README.md
+  - _templates/

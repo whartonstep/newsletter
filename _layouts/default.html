@@ -1,0 +1,38 @@
+{% assign sec = site.sections[page.section] %}<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.layout == "issue" %}{{ page.date | date: "%-m/%-d" }} · {% endif %}{{ sec.name }}</title>
+  <meta name="description" content="{{ sec.description }}">
+  {% if sec.hide_from_search %}<meta name="robots" content="noindex, nofollow">{% endif %}
+  <link rel="icon" href="{{ site.favicon_url }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="masthead">
+    <a href="{{ sec.home | relative_url }}"><img class="logo" src="{{ site.logo_url }}" alt="Wharton, University of Pennsylvania – STEP: Successful Transition and Empowerment Program"></a>
+    <h1>{{ sec.name }}</h1>
+    <p class="subtitle">{{ page.subtitle | default: "Weekly news, events &amp; reminders" }}</p>
+  </header>
+
+  <nav class="banner">
+    <span><strong>Looking for links, deadlines &amp; cohort standings?</strong> They live on the Resource Hub.</span>
+    <span class="banner-links">
+      <a class="pill-link ghost" href="{{ sec.archive | relative_url }}">Past issues</a>
+      <a class="pill-link" href="{{ site.resourcehub_url }}">Resource Hub</a>
+    </span>
+  </nav>
+
+  <main class="page">
+    {{ content }}
+  </main>
+
+  <footer class="site-foot">
+    <a href="{{ site.linktree_url }}">STEP links</a> ·
+    <a href="{{ site.resourcehub_url }}">Resource Hub</a> ·
+    <a href="{{ sec.archive | relative_url }}">All issues</a>
+  </footer>
+  <script src="{{ '/assets/issue.js' | relative_url }}"></script>
+</body>
+</html>

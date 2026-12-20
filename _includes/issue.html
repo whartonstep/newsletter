@@ -1,0 +1,10 @@
+{% assign p = include.post %}
+<article class="issue">
+  <div class="issue-head">
+    <span class="issue-date">{{ p.date | date: "%B %-d, %Y" | upcase }}</span>
+    <span class="issue-legend"><span class="new-tag">New</span> = new this week</span>
+  </div>
+  <div class="issue-body">
+    {{ include.content | default: p.content }}
+  </div>
+</article>

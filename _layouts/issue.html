@@ -1,0 +1,15 @@
+---
+layout: default
+---
+{% include issue.html post=page content=content %}
+
+{% comment %} Previous/next within this newsletter only (issues are listed newest first). {% endcomment %}
+{% assign list = site.categories[page.section] %}
+{% assign i = 0 %}{% assign older = nil %}{% assign newer = nil %}
+{% for p in list %}{% if p.url == page.url %}{% assign i = forloop.index0 %}{% endif %}{% endfor %}
+{% assign older_i = i | plus: 1 %}{% assign newer_i = i | minus: 1 %}
+{% assign older = list[older_i] %}{% if i > 0 %}{% assign newer = list[newer_i] %}{% endif %}
+<div class="issue-nav">
+  {% if older %}<a href="{{ older.url | relative_url }}">← {{ older.date | date: "%B %-d" }} issue</a>{% else %}<span></span>{% endif %}
+  {% if newer %}<a href="{{ newer.url | relative_url }}">{{ newer.date | date: "%B %-d" }} issue →</a>{% endif %}
+</div>
