@@ -34,10 +34,10 @@
       if (!h.id) h.id = 'item-' + i;
       var li = document.createElement('li');
       li.className = h.tagName === 'H2' ? 'toc-section' : 'toc-item';
+      if (h.classList.contains('new')) li.classList.add('is-new');
       var a = document.createElement('a');
       a.href = '#' + h.id;
       a.textContent = h.textContent;
-      if (h.classList.contains('new')) a.style.fontWeight = '700';
       li.appendChild(a);
       ol.appendChild(li);
     });

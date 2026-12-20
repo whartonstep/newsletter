@@ -39,3 +39,11 @@ Details.
 **Name!**
 
 {% include photo.html file="2027-01-25-cohort-director.jpg" alt="Name with their pod" %}
+
+<!-- Birthdays: delete from here to the end if there are none this week. -->
+### Birthdays 🎂
+
+Happy birthday to:
+
+- **Name** (Jan 26)
+- **Name** (Jan 29)

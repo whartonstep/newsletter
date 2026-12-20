@@ -30,9 +30,19 @@ h1 { font-size: 24px; font-weight: 700; margin-bottom: 4px; }
 .toc { border-right: 1px solid #000; border-bottom: 1px solid #000; padding: 14px 16px; font-size: 14px; }
 .toc-title { font-weight: 700; color: #0C447C; margin-bottom: 6px; }
 .toc ol { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 4px 24px; }
-.toc li.toc-section { grid-column: 1 / -1; font-weight: 700; margin-top: 6px; color: #333; }
+/* Section headers: navy, bold, small caps-style label with a rule under it */
+.toc li.toc-section { grid-column: 1 / -1; margin-top: 12px; padding-bottom: 4px; border-bottom: 1px solid #B5D4F4; }
 .toc li.toc-section:first-child { margin-top: 0; }
+.toc li.toc-section a { color: #0C447C; font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; text-decoration: none; }
+.toc li.toc-section a:hover { text-decoration: underline; }
+/* Items: all identical */
 .toc li.toc-item { padding-left: 12px; }
+.toc li.toc-item a { font-weight: 400; font-size: 14px; }
+/* Red dot = new this week (matches the red "New" tags) */
+.new-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #990000; margin-right: 6px; vertical-align: 1px; }
+.issue-legend .new-tag { margin-left: 0; margin-right: 4px; }
+.toc li.toc-item { position: relative; }
+.toc li.toc-item.is-new::before { content: ""; position: absolute; left: 1px; top: 0.6em; width: 7px; height: 7px; border-radius: 50%; background: #990000; }
 
 /* Each "## Section" becomes a cell like the Resource Hub board */
 .issue-body h2, .cell-head { background: #0C447C; color: #fff; font-weight: 700; font-size: 15px; text-align: center; padding: 10px 8px; border-right: 1px solid #000; border-bottom: 1px solid #000; }

@@ -21,6 +21,9 @@ engines not to list them, but that only keeps them out of Google; it doesn't loc
 4. Paste the template, replace the placeholder text, and click **Commit changes**.
 5. Wait about a minute, then refresh the site. Email the link to the right list.
 
+Optional sections: if there's nothing for a section one week (for example leadership's **Birthdays**
+under Fun Stuff), just delete it from that issue. "In this issue" updates itself.
+
 ## Adding flyers and photos
 
 1. Save the flyer as a JPG or PNG (from Canva: **Share → Download → JPG**). Name it with the event date,
@@ -44,7 +47,7 @@ Only use images STEP made or has permission to use: this site is public. Cartoon
 |---|---|
 | `## 1. STEP Events & Announcements` | A navy section bar (like the Resource Hub) |
 | `### Event name` | An item in the section; it's added to "In this issue" automatically |
-| `{: .new}` on the line right under a `###` | A red **New** tag on that item |
+| `{: .new}` on the line right under a `###` | A red **New** tag on that item, and a red dot next to it in "In this issue" |
 | `**Tue, Nov 17 · 6:30 PM · JMHH G50**` right under the title | The date/place line in blue |
 | `**bold**` | **bold** |
 | `[RSVP here](https://link){: .btn}` | A red button |
