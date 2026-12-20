@@ -20,6 +20,7 @@ sections:
     home: "/leadership/"
     archive: "/leadership/archive/"
     hide_from_search: true
+    show_resourcehub: true      # only leadership pages link to the Resource Hub
 
 markdown: kramdown
 timezone: America/New_York

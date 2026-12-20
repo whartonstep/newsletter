@@ -17,11 +17,18 @@
   </header>
 
   <nav class="banner">
+    {% if sec.show_resourcehub %}
     <span><strong>Looking for links, deadlines &amp; cohort standings?</strong> They live on the Resource Hub.</span>
     <span class="banner-links">
       <a class="pill-link ghost" href="{{ sec.archive | relative_url }}">Past issues</a>
       <a class="pill-link" href="{{ site.resourcehub_url }}">Resource Hub</a>
     </span>
+    {% else %}
+    <span><strong>Missed a week?</strong> Every newsletter is saved here.</span>
+    <span class="banner-links">
+      <a class="pill-link" href="{{ sec.archive | relative_url }}">Past issues</a>
+    </span>
+    {% endif %}
   </nav>
 
   <main class="page">
@@ -30,7 +37,7 @@
 
   <footer class="site-foot">
     <a href="{{ site.linktree_url }}">STEP links</a> ·
-    <a href="{{ site.resourcehub_url }}">Resource Hub</a> ·
+    {% if sec.show_resourcehub %}<a href="{{ site.resourcehub_url }}">Resource Hub</a> ·{% endif %}
     <a href="{{ sec.archive | relative_url }}">All issues</a>
   </footer>
   <script src="{{ '/assets/issue.js' | relative_url }}"></script>
