@@ -37,4 +37,5 @@ defaults:
 
 exclude:
   - README.md
-  - _templates/
+  - first-years/new-issue-template.md
+  - leadership/new-issue-template.md

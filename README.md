@@ -2,20 +2,39 @@
 
 This repo holds two newsletters. Each has its own link, and neither page links to the other:
 
-| Newsletter | Link to send | Issues live in | Template |
-|---|---|---|---|
-| First-Years | https://whartonstep.github.io/newsletter/ | `first-years/_posts/` | `_templates/new-first-years-issue.md` |
-| Leadership | https://whartonstep.github.io/newsletter/leadership/ | `leadership/_posts/` | `_templates/new-leadership-issue.md` |
+| Newsletter | Link to send | Folder |
+|---|---|---|
+| First-Years | https://whartonstep.github.io/newsletter/ | `first-years/` |
+| Leadership | https://whartonstep.github.io/newsletter/leadership/ | `leadership/` |
 
 Each link always shows that newsletter's newest issue; older ones are under **Past issues**.
 
 Neither link is password-protected: anyone who has a link can open it. The leadership pages ask search
 engines not to list them, but that only keeps them out of Google; it doesn't lock them.
 
+## What's in this repo
+
+Each newsletter's folder holds everything for that newsletter, and the two folders are set up the same way:
+
+| Path | What it is |
+|---|---|
+| `first-years/`, `leadership/` | One folder per newsletter. The folder an issue sits in decides which newsletter it belongs to. |
+| ↳ `_posts/` | The issues, one file per week |
+| ↳ `new-issue-template.md` | Copy this to start a new issue |
+| ↳ `index.html` | The newsletter's link: always shows the newest issue |
+| ↳ `archive.html` | The **Past issues** page |
+| `flyers/`, `photos/` | Images used in issues |
+| `assets/` | Styles (`style.css`) and the script that builds "In this issue" (`issue.js`) |
+| `_layouts/`, `_includes/` | The page design both newsletters share |
+| `_config.yml` | Newsletter names, links and settings |
+
+Names that start with `_` are ones GitHub Pages looks for by that exact name. They build the site but
+aren't pages themselves. Don't rename those, or the `first-years` and `leadership` folders: the site depends on their names.
+
 ## Posting this week's issue (about 5 minutes, all in the browser)
 
-1. Open the right template in `_templates/` on GitHub and copy everything in it.
-2. Go to that newsletter's `_posts` folder (`first-years/_posts` or `leadership/_posts`) and click **Add file → Create new file**.
+1. Open that newsletter's folder (`first-years` or `leadership`), open `new-issue-template.md`, and copy everything in it.
+2. In the same folder, open `_posts` and click **Add file → Create new file**.
 3. Name the file with the issue date, for example `2026-12-14-first-years-newsletter.md`
    or `2026-12-14-leadership-newsletter.md`. **The date in the name sets the issue date.**
 4. Paste the template, replace the placeholder text, and click **Commit changes**.
