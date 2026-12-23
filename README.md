@@ -23,8 +23,9 @@ Each newsletter's folder holds everything for that newsletter, and the two folde
 | ↳ `new-issue-template.md` | Copy this to start a new issue |
 | ↳ `index.html` | The newsletter's link: always shows the newest issue |
 | ↳ `archive.html` | The **Past issues** page |
-| `flyers/`, `photos/` | Images used in issues |
-| `assets/` | Styles (`style.css`) and the script that builds "In this issue" (`issue.js`) |
+| `assets/` | Styles (`style.css`), the script that builds "In this issue" (`issue.js`), and the images used in issues |
+| ↳ `flyers/` | Event flyers |
+| ↳ `photos/` | Cohort Director pictures and other photos |
 | `_layouts/`, `_includes/` | The page design both newsletters share |
 | `_config.yml` | Newsletter names, links and settings |
 
@@ -47,7 +48,7 @@ under Fun Stuff), just delete it from that issue. "In this issue" updates itself
 
 1. Save the flyer as a JPG or PNG (from Canva: **Share → Download → JPG**). Name it with the event date,
    like `2026-12-04-day-of-service.jpg`.
-2. On GitHub, open the `flyers` folder (or `photos` for Cohort Director pictures), click
+2. On GitHub, open the `assets/flyers` folder (or `assets/photos` for Cohort Director pictures), click
    **Add file → Upload files**, drag the image in, and commit.
 3. In the issue, put this line right under the event's date line:
 
